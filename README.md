@@ -10,7 +10,7 @@ I am a 2nd year undergraduate studying Physics with Data Science. I have particu
 - Implemented a strongly-typed, high-level programming language based in python
 - Investigated and implemented compiled and interpreted execution methods
 
-### Signal Whitening and Spectral Analysis
+### Signal Whitening and Spectral Analysis (BBH Merger Event Analysis)
 [View Project](https://github.com/MultipleNewts/ligo-merger-analysis)
 - Investigated and implemented Welch's method, a FFT-based spectral density analysis to avoid time-dependence of noise
 - Implemented data whitening techniques to reduce the presence of noise in a low signal-to-noise ratio dataset
