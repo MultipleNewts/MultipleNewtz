@@ -15,7 +15,7 @@ I am a 2nd year undergraduate studying Physics with Data Science. I have particu
 - Investigated and implemented Welch's method, a FFT-based spectral density analysis to avoid time-dependence of noise
 - Implemented data whitening techniques to reduce the presence of noise in a low signal-to-noise ratio dataset
 - Benchmarked algorithm accuracy against libraries such as SciPy
-- Ongoing.
+- Detected possible black hole merger event that aligned with published event records
 
 ### Computational Algorithms for Mathematical Functions
 - Implemented the CORDIC algorithm for high-speed, high-accuracy computation of trigonometric and hyperbolic functions
