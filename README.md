@@ -1,5 +1,5 @@
 ## Physics Undergraduate | Data Analyst
-I am a 2nd year undergraduate studying Physics with Data Science. I have particular interests in:
+I am a 3rd year undergraduate studying Physics with Data Science. I have particular interests in:
 - Statsistical Methods for Data Processing
 - Efficient and Accurate Computational Methods
 - Computational Physics
